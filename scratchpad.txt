@@ -1,0 +1,11 @@
+# beginner mistakes
+- forgetting e.preventDefault()
+- directly changing state like this: formData.name = "Sachin";
+- forgetting the spread operator: 
+    WRONG: setFormData({ name: e.target.value });
+    CORRECT: setFormData({ ...formData, name: e.target.value });
+
+# Task For Today
+- Add one more field called Learning Goal
+- The user should type why they want to join the course.
+- Then show that value in the success message also
